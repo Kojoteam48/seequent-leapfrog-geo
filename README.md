@@ -124,3 +124,4 @@ The estimate likely ran outside the mineralised volume or the search ellipsoid i
 Seequent Leapfrog Geo is a commercial product of Seequent Limited. Windows is a trademark of Microsoft Corporation. Feature names, dialogs, and file formats described here reflect the current Windows release and may change between versions.
 
 <!-- m:1e59a99f72 -->
+
